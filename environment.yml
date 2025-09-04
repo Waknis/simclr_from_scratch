@@ -1,0 +1,19 @@
+name: simclr
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pytorch>=2.2
+  - torchvision>=0.17
+  - numpy>=1.26
+  - pip>=23
+  - pip:
+      - tqdm>=4.66
+      - pyyaml>=6.0
+      - tensorboard>=2.16
+      - pandas>=2.2
+      - rich>=13.7
+      - typing-extensions>=4.10
+      - pillow>=10.2
+      - pytest>=8.0

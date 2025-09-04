@@ -1,0 +1,34 @@
+seed: 123
+data:
+  root: data
+  name: CIFAR10
+  batch_size: 128
+  num_workers: 2
+  download: true
+augment:
+  s: 0.5
+  blur_prob: 0.0
+  solarize_prob: 0.0
+model:
+  backbone: resnet18
+  proj_hidden: 256
+  proj_out: 64
+optim:
+  lr: 0.1
+  weight_decay: 0.0001
+  momentum: 0.9
+  warmup_epochs: 2
+trainer:
+  max_epochs: 4
+  temperature: 0.5
+  amp: false
+  clip_grad_norm: 1.0
+  log_every: 20
+  ckpt_path: runs/simclr_latest.pt
+  log_dir: runs/tb
+  csv_log: runs/logs.csv
+eval:
+  batch_size: 256
+  lr: 0.05
+  max_epochs: 10
+  weight_decay: 0.0
